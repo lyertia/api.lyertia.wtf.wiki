@@ -1,2 +1,0 @@
-- Examples (with screenshots): 
-- Game type list: 
