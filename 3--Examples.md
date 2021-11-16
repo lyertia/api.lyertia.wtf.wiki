@@ -192,6 +192,17 @@
 }
 ```
 ***
+- **Free**
+  - `GET /free/:game?host=HOST_IP&port=HOST_PORT`
+  - Result:
+ ```json
+ {
+     "maxPlayers":80,
+     "online":6,
+     "success":true
+     }
+  ```
+***
 - **Select**
     - `GET /api/select/:game?auth=AUTH_KEY&host=HOST_IP&port=HOST_PORT&online&maxPlayer`
     - Result:
