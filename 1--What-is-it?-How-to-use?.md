@@ -24,6 +24,9 @@
     - All
         - `GET /api/all/:game?auth=AUTH_KEY&host=HOST_IP&port=HOST_PORT`
         - This gives all properties in the object
+    - Free
+        - `GET /free/:game?host=HOST_IP&port=HOST_PORT`
+        - This gives online and max players info.
     - Select
         - `GET /api/select/:game?auth=AUTH_KEY&host=HOST_IP&port=HOST_PORT`
         - This is a custom fetch type that allows you to select which properties you want to select
