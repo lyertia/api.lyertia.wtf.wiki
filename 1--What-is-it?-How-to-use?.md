@@ -36,3 +36,4 @@
 
 ### How to get Auth Key?
 - To get auth key you should join to our discord server: https://discord.gg/mv9Tbky42T
+- Note: This is completely free and you will not be charged a monetary fee.
